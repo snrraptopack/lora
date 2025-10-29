@@ -378,7 +378,7 @@ function DeviceMap({ devices }: { devices: Device[] }) {
     : [-23.442, 146.121];
   const bounds: LatLngBoundsExpression = devices.map(d => [d.location.lat, d.location.lng]) as unknown as LatLngBoundsExpression;
   return (
-    <MapContainer center={center} zoom={12} style={{ height: '100%', width: '100%' }} scrollWheelZoom>
+    <MapContainer center={center} zoom={12} style={{ height: '100%', width: '100%' }} scrollWheelZoom={true}>
       <TileLayer
         attribution='&copy; OpenStreetMap contributors'
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
